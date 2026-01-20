@@ -1,0 +1,12 @@
+[
+  {
+    "id": "L-100",
+    "userId": "MNG-001",
+    "date": "2026-01-07",
+    "start": "09:00",
+    "end": "12:00",
+    "activity": "Membuat modul autentikasi",
+    "attachments": ["screenshot.png"],
+    "status": "submitted"
+  }
+]

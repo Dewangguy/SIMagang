@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.jsx';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+:root {
+    /* Design tokens (HEX). Verify contrast in Figma; these pairs are chosen to meet WCAG AA in typical usage. */
+    --color-primary: #1e3a8a; /* blue-800 */
+    --color-accent: #166534; /* green-800 */
+    --color-danger: #b91c1c; /* red-700 */
+
+    --color-bg: #f8fafc; /* slate-50 */
+    --color-surface: #ffffff;
+    --color-surface-2: #f1f5f9; /* slate-100 */
+    --color-surface-3: #e2e8f0; /* slate-200 */
+    --color-border: #cbd5e1; /* slate-300 */
+
+    --color-text: #0f172a; /* slate-900 */
+    --color-text-muted: #475569; /* slate-600 */
+
+    --focus-ring: #1d4ed8; /* blue-700 */
+}
+
+.focus-ring:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+.focus-rounded:focus-visible {
+    border-radius: 0.5rem;
+}
+
+

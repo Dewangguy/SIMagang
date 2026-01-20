@@ -1,0 +1,55 @@
+{
+    "app": {
+        "name": "Sistem Informasi/Manajemen Magang",
+        "skipToContent": "Lewati ke konten",
+        "language": "Bahasa",
+        "indonesian": "Bahasa Indonesia",
+        "english": "Bahasa Inggris"
+    },
+    "nav": {
+        "dashboard": "Dashboard",
+        "absensi": "Absensi",
+        "logbook": "Logbook Harian",
+        "tugas": "Tugas & Project",
+        "dataMagang": "Data Magang",
+        "supervisor": "Pegawai & Supervisor",
+        "pesertaBimbingan": "Peserta Bimbingan",
+        "laporan": "Rekap & Laporan",
+        "evaluasi": "Evaluasi & Penilaian",
+        "notifikasi": "Notifikasi & Chat",
+        "permintaan": "Permintaan Magang",
+        "divisi": "Divisi",
+        "pengaturan": "Pengaturan Program",
+        "audit": "Audit & Log",
+        "profil": "Profil",
+        "bantuan": "Bantuan & Onboarding"
+    },
+    "auth": {
+        "title": "Masuk",
+        "subtitle": "Kelola magang end-to-end dengan aman.",
+        "emailOrNrp": "Email atau NRP",
+        "password": "Kata sandi",
+        "forgot": "Lupa kata sandi?",
+        "login": "Masuk",
+        "signingIn": "Memproses…",
+        "invalidCredentials": "Email/NRP atau kata sandi tidak valid.",
+        "continueWithGoogle": "Lanjut dengan Google",
+        "continueWithSso": "Lanjut dengan SSO",
+        "helper": "Gunakan akun instansi/korporat Anda untuk SSO jika tersedia."
+    },
+    "common": {
+        "search": "Cari",
+        "filters": "Filter",
+        "save": "Simpan",
+        "cancel": "Batal",
+        "submit": "Kirim",
+        "approve": "Setujui",
+        "reject": "Tolak",
+        "export": "Ekspor",
+        "generate": "Generate",
+        "download": "Unduh",
+        "upload": "Unggah",
+        "viewAll": "Lihat semua",
+        "logout": "Keluar"
+    }
+}

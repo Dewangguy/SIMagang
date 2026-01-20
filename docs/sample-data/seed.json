@@ -1,0 +1,36 @@
+{
+  "peserta": [
+    {
+      "id": "MNG-001",
+      "nama": "Dewangga Bintang",
+      "nrp": "2024001",
+      "jurusan": "Teknik Informatika",
+      "periode": "2026-01-01—2026-03-31",
+      "kontak": "0857xxxx",
+      "status": "aktif"
+    }
+  ],
+  "absensi": [
+    {
+      "userId": "MNG-001",
+      "date": "2026-01-07",
+      "checkIn": "08:01",
+      "checkOut": "17:10",
+      "method": "QR",
+      "lat": -6.2,
+      "lng": 106.8
+    }
+  ],
+  "logbook": [
+    {
+      "id": "L-100",
+      "userId": "MNG-001",
+      "date": "2026-01-07",
+      "start": "09:00",
+      "end": "12:00",
+      "activity": "Membuat modul autentikasi",
+      "attachments": ["screenshot.png"],
+      "status": "submitted"
+    }
+  ]
+}

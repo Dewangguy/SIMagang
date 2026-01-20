@@ -1,0 +1,55 @@
+{
+    "app": {
+        "name": "Internship Information/Management System",
+        "skipToContent": "Skip to content",
+        "language": "Language",
+        "indonesian": "Indonesian",
+        "english": "English"
+    },
+    "nav": {
+        "dashboard": "Dashboard",
+        "absensi": "Attendance",
+        "logbook": "Daily Logbook",
+        "tugas": "Tasks & Projects",
+        "dataMagang": "Intern Data",
+        "supervisor": "Employees & Supervisors",
+        "pesertaBimbingan": "Supervised Interns",
+        "laporan": "Reports",
+        "evaluasi": "Evaluation",
+        "notifikasi": "Notifications & Chat",
+        "permintaan": "Requests",
+        "divisi": "Divisions",
+        "pengaturan": "Program Settings",
+        "audit": "Audit & Logs",
+        "profil": "Profile",
+        "bantuan": "Help & Onboarding"
+    },
+    "auth": {
+        "title": "Sign in",
+        "subtitle": "Manage internships end-to-end securely.",
+        "emailOrNrp": "Email or Student ID",
+        "password": "Password",
+        "forgot": "Forgot password?",
+        "login": "Sign in",
+        "signingIn": "Signing in…",
+        "invalidCredentials": "Invalid email/student ID or password.",
+        "continueWithGoogle": "Continue with Google",
+        "continueWithSso": "Continue with SSO",
+        "helper": "Use your organization account for SSO if available."
+    },
+    "common": {
+        "search": "Search",
+        "filters": "Filters",
+        "save": "Save",
+        "cancel": "Cancel",
+        "submit": "Submit",
+        "approve": "Approve",
+        "reject": "Reject",
+        "export": "Export",
+        "generate": "Generate",
+        "download": "Download",
+        "upload": "Upload",
+        "viewAll": "View all",
+        "logout": "Sign out"
+    }
+}
