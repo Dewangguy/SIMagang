@@ -59,8 +59,8 @@ export function PesertaBimbinganPage() {
                             <tr className="text-left text-[color:var(--color-text-muted)]">
                                 <th className="py-2 pr-4">Nama</th>
                                 <th className="py-2 pr-4">NRP</th>
-                                <th className="py-2 pr-4">Perusahaan</th>
-                                <th className="py-2 pr-4">Posisi</th>
+                                <th className="py-2 pr-4">Asal Kampus</th>
+                                <th className="py-2 pr-4">Penempatan</th>
                                 <th className="py-2 pr-4">Aksi</th>
                             </tr>
                         </thead>
@@ -79,8 +79,8 @@ export function PesertaBimbinganPage() {
                                     >
                                         <td className="py-2 pr-4">{row?.participant?.name || '—'}</td>
                                         <td className="py-2 pr-4">{row?.participant?.nrp || '—'}</td>
+                                        <td className="py-2 pr-4">{row?.internship?.institution || '—'}</td>
                                         <td className="py-2 pr-4">{row?.internship?.company || '—'}</td>
-                                        <td className="py-2 pr-4">{row?.internship?.position || '—'}</td>
                                         <td className="py-2 pr-4">
                                             <div className="flex flex-wrap gap-2">
                                                 <Button

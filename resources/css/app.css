@@ -13,20 +13,20 @@
 
 :root {
     /* Design tokens (HEX). Verify contrast in Figma; these pairs are chosen to meet WCAG AA in typical usage. */
-    --color-primary: #1e3a8a; /* blue-800 */
-    --color-accent: #166534; /* green-800 */
+    --color-primary: #2563eb; /* blue-600 */
+    --color-accent: #0f766e; /* teal-700 */
     --color-danger: #b91c1c; /* red-700 */
 
-    --color-bg: #f8fafc; /* slate-50 */
+    --color-bg: #f6f8fb; /* off-white */
     --color-surface: #ffffff;
-    --color-surface-2: #f1f5f9; /* slate-100 */
-    --color-surface-3: #e2e8f0; /* slate-200 */
-    --color-border: #cbd5e1; /* slate-300 */
+    --color-surface-2: #f3f4f6; /* gray-100 */
+    --color-surface-3: #e5e7eb; /* gray-200 */
+    --color-border: #e5e7eb; /* gray-200 */
 
     --color-text: #0f172a; /* slate-900 */
-    --color-text-muted: #475569; /* slate-600 */
+    --color-text-muted: #6b7280; /* gray-500 */
 
-    --focus-ring: #1d4ed8; /* blue-700 */
+    --focus-ring: #2563eb; /* blue-600 */
 }
 
 .focus-ring:focus-visible {

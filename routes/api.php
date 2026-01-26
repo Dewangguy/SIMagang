@@ -115,7 +115,7 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::post('/conversations/{conversation}/messages', [ChatController::class, 'send']);
     });
 
-    Route::get('/audit', [AuditController::class, 'index'])->middleware('role:admin');
+    Route::get('/audit', [AuditController::class, 'index'])->middleware('role:admin,pembimbing,peserta');
 
     // Admin user management (peserta/pembimbing/admin)
     Route::get('/users', [UserController::class, 'index'])->middleware('role:admin');

@@ -69,11 +69,7 @@ function AppRoutes() {
                 />
                 <Route
                     path="/audit"
-                    element={
-                        <RequireRole roles={['admin']}>
-                            <AuditLogPage />
-                        </RequireRole>
-                    }
+                    element={<AuditLogPage />}
                 />
                 <Route path="/bantuan" element={<BantuanOnboardingPage />} />
 

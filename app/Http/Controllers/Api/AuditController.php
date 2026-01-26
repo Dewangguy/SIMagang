@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\AuditEvent;
+use App\Models\User;
 use Illuminate\Http\Request;
 
 class AuditController extends Controller
@@ -15,9 +16,18 @@ class AuditController extends Controller
             'userId' => ['nullable', 'integer'],
         ]);
 
+        $authUser = $request->user();
+
         $query = AuditEvent::query()->orderByDesc('id');
         if (! empty($data['action'])) $query->where('action', $data['action']);
-        if (! empty($data['userId'])) $query->where('user_id', $data['userId']);
+
+        if ($authUser->role === User::ROLE_ADMIN) {
+            if (! empty($data['userId'])) {
+                $query->where('user_id', $data['userId']);
+            }
+        } else {
+            $query->where('user_id', $authUser->id);
+        }
 
         return response()->json(['items' => $query->limit(200)->get()]);
     }
